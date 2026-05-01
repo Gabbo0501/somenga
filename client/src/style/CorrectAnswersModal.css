@@ -1,0 +1,200 @@
+/* ==================== CORRECT ANSWERS MODAL ==================== */
+.answers-modal {
+  max-width: 700px;
+  padding: 0;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  border: 2px solid var(--color-4);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.answers-modal .modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.6rem 2rem;
+  background-color: var(--color-4);
+  border-bottom: none;
+  flex-shrink: 0;
+}
+
+.answers-modal .modal-header h2 {
+  font-size: 1.6rem;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+  font-weight: 700;
+}
+
+.answers-modal .modal-close-btn {
+  color: white;
+}
+
+.answers-modal .modal-close-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: rotate(90deg);
+}
+
+.answers-body {
+  padding: 2rem;
+  max-height: 450px;
+  overflow-y: auto;
+  background-color: white;
+  flex: 1;
+}
+
+/* Minimal scrollbar */
+.answers-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.answers-body::-webkit-scrollbar-track {
+  background: rgba(149,120,79,0.06);
+}
+
+.answers-body::-webkit-scrollbar-thumb {
+  background: var(--color-1);
+  border-radius: 3px;
+}
+
+.answers-body::-webkit-scrollbar-thumb:hover {
+  background: var(--color-4);
+}
+
+.answers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.answer-item {
+  background-color: var(--color-3);
+  border-radius: 8px;
+  padding: 1.2rem 1.5rem;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.answer-item.correct {
+  border-color: #2e7d32;
+  background-color: rgba(46, 125, 50, 0.06);
+}
+
+.answer-item.incorrect {
+  border-color: #c62828;
+  background-color: rgba(198, 40, 40, 0.06);
+}
+
+.answer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid rgba(103,63,63,0.12);
+}
+
+.quiz-number {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-4);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.7;
+}
+
+.answer-status {
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.answer-status.correct {
+  color: #2e7d32;
+}
+
+.answer-status.incorrect {
+  color: #c62828;
+}
+
+.answer-status i {
+  font-size: 1rem;
+}
+
+.answer-question {
+  font-size: 1rem;
+  color: var(--color-4);
+  margin: 0 0 1rem 0;
+  line-height: 1.5;
+  font-weight: 600;
+  text-align: left;
+}
+
+/* Ensure long questions wrap inside the answers modal */
+.answer-question, .answer-value {
+  overflow-wrap: anywhere;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.answer-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* grid layout to align label and value columns to the right */
+.answer-row {
+  display: grid;
+  grid-template-columns: minmax(90px, 140px) 1fr;
+  gap: 0.8rem;
+  font-size: 0.95rem;
+  align-items: start;
+}
+
+.answer-label {
+  color: var(--color-1);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-size: 0.85rem;
+  justify-self: start;
+  text-align: left;
+}
+
+.answer-value {
+  color: var(--color-4);
+  justify-self: start;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.correct-answer .answer-value {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.submitted-answer .answer-value {
+  color: #c62828;
+}
+
+.answers-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--color-3);
+  background-color: white;
+  flex-shrink: 0;
+}
+
+.answers-footer .modal-btn {
+  padding: 0.55rem 1.2rem;
+  font-size: 0.95rem;
+  border-radius: 10px;
+  min-width: auto;
+}

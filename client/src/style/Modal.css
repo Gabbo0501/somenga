@@ -1,0 +1,317 @@
+/* ==================== SHARED MODAL STYLES ==================== */
+
+/* Backdrop for all modals */
+.modal-backdrop,
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.2s ease-out;
+}
+
+/* Base modal content */
+.modal-content {
+  background-color: var(--color-3);
+  border-radius: 16px;
+  padding: 3rem 3.5rem;
+  max-width: 520px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 1px rgba(0, 0, 0, 0.2);
+  animation: scaleIn 0.3s ease-out;
+  border: 2px solid rgba(103, 63, 63, 0.15);
+}
+
+/* Dialect/Dictionary modals override padding */
+.modal-content.dialect-modal,
+.modal-content.dictionary-modal {
+  padding: 0;
+}
+
+/* ==================== MODAL HEADER ==================== */
+.modal-title {
+  font-size: 1.5rem;
+  color: var(--color-dark);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+/* ==================== MODAL TEXT ==================== */
+.modal-text {
+  font-size: 0.95rem;
+  color: var(--color-dark);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+/* ==================== MODAL BUTTONS ==================== */
+.modal-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.modal-btn {
+  padding: 0.9rem 2.5rem;
+  border: 2px solid var(--color-4);
+  background-color: rgba(255, 255, 255, 0.9);
+  color: var(--color-4);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-weight: 700;
+  border-radius: 8px;
+  min-width: 140px;
+}
+
+.modal-btn:hover {
+  background-color: var(--color-4);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.modal-btn.primary {
+  background-color: var(--color-4);
+  color: white;
+}
+
+.modal-btn.primary:hover {
+  background-color: var(--color-4);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* ==================== CLOSE BUTTON ==================== */
+.modal-close-btn {
+  background: none;
+  border: none;
+  color: var(--color-4);
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+}
+
+.modal-close-btn > i,
+.modal-close-btn > svg {
+  display: block;
+  line-height: 1;
+}
+
+/* Dark header modals (dialect/dictionary) */
+.dialect-modal .modal-header,
+.dictionary-modal .modal-header {
+  background-color: var(--color-dark);
+  border-bottom-color: rgba(0, 0, 0, 0.18);
+}
+
+.dialect-modal .modal-header h2,
+.dictionary-modal .modal-header h2 {
+  color: white;
+}
+
+.dialect-modal .modal-close-btn,
+.dictionary-modal .modal-close-btn {
+  color: white;
+}
+
+.dialect-modal .modal-close-btn:hover,
+.dictionary-modal .modal-close-btn:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  transform: rotate(90deg) scale(1.03);
+}
+
+/* ==================== LOADING & ERROR STATES ==================== */
+.loading-state,
+.error-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--color-1);
+}
+
+.loading-state i,
+.error-state i {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.loading-state p,
+.error-state p {
+  font-size: 1rem;
+  color: var(--color-dark);
+  margin: 0;
+}
+
+.error-state {
+  color: var(--color-dark);
+}
+
+.error-state i {
+  color: #d84315;
+}
+
+/* Empty state */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--color-1);
+}
+
+.empty-state i {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+.empty-state p {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* ==================== SUCCESS MODAL ==================== */
+.success-modal .modal-content {
+  padding: 3.5rem 3.5rem 3rem;
+}
+
+.success-icon {
+  font-size: 5rem;
+  color: #2e7d32;
+  margin-bottom: 1.5rem;
+  animation: bounceIn 0.6s ease-out;
+}
+
+.success-modal .modal-title {
+  font-size: 2.2rem;
+  margin-bottom: 0.8rem;
+  color: #2e7d32;
+  letter-spacing: 0.2em;
+}
+
+.success-modal .modal-text {
+  font-size: 1rem;
+  margin-bottom: 2.5rem;
+  color: var(--color-dark);
+  opacity: 0.75;
+}
+
+.success-modal .modal-btn.primary {
+  background-color: var(--color-dark);
+}
+
+.success-modal .modal-btn.primary:hover {
+  background-color: var(--color-dark);
+}
+
+.success-modal .modal-btn:not(.primary) {
+  border-color: gray;
+  color: var(--color-dark);
+  background-color: rgba(255,255,255,0.95);
+}
+
+.success-modal .modal-btn:not(.primary):hover {
+  background-color: gray;
+  border-color: gray;
+  color: var(--color-light);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* ==================== EXIT MODAL ==================== */
+.exit-modal .modal-content {
+  padding: 3.5rem 3.5rem 3rem;
+}
+
+.exit-icon {
+  font-size: 5rem;
+  color: #d84315;
+  margin-bottom: 1.5rem;
+  animation: bounceIn 0.6s ease-out;
+}
+
+.exit-modal .modal-title {
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+  color: #d84315;
+  letter-spacing: 0.12em;
+}
+
+.exit-modal .modal-text {
+  font-size: 1rem;
+  margin-bottom: 2.5rem;
+  color: var(--color-dark);
+  opacity: 0.75;
+  line-height: 1.6;
+}
+
+.exit-modal .modal-btn.primary {
+  background-color: var(--color-dark);
+}
+
+.exit-modal .modal-btn.primary:hover {
+  background-color: var(--color-dark);
+}
+
+.exit-modal .modal-btn:not(.primary) {
+  border-color: gray;
+  color: var(--color-dark);
+  background-color: rgba(255,255,255,0.95);
+}
+
+.exit-modal .modal-btn:not(.primary):hover {
+  background-color: gray;
+  border-color: gray;
+  color: var(--color-light);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}

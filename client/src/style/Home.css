@@ -1,0 +1,90 @@
+.home-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 0;
+  flex: 0 0 auto;
+  overflow: visible;
+}
+
+.hero-section {
+  width: 100%;
+  text-align: center;
+  padding: 0rem 1rem;
+  overflow: visible;
+}
+
+.hero-image-container {
+  position: relative;
+}
+
+.hero-subtitle {
+  font-size: 1.02rem;
+  color: white;
+  margin: 0 0 0.5rem;
+  line-height: 1.5;
+  font-style: italic;
+  position: relative;
+  z-index: 5;
+}
+
+/* Ensure button descriptions stay under their buttons and don't push layout
+   Reduce padding of the shadow background just for these descriptions */
+.button-wrapper .button-description.shadow-main {
+  display: block;
+  padding: 0.15rem 0.45rem;
+  border-radius: 6px;
+  margin: 0.5rem auto 0;
+  max-width: 360px;
+  white-space: normal;
+  font-size: 1.05rem;
+}
+
+@media (min-width: 992px) {
+  .button-wrapper .button-description.shadow-main {
+    max-width: 420px;
+  }
+}
+
+.action-buttons .btn {
+  min-width: 170px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* NotFound page buttons */
+.not-found-page .btn {
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .placeholder-image {
+    max-height: 38vh;
+    padding: 1rem;
+  }
+  .action-buttons .btn {
+    min-width: 180px;
+  }
+}
+
+/* Hero background image inserted in Home page */
+.hero-bg-image {
+  display: block;
+  max-width: 1100px;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  margin: 0 auto 0;
+  position: relative;
+  z-index: 1;
+  max-height: 60vh;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .hero-bg-image {
+    max-height: 38vh;
+  }
+}

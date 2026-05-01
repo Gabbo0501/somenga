@@ -1,0 +1,129 @@
+{
+  "model": "ggml-large-v3-turbo.bin",
+  "language": "it",
+  "prompt": "Trascrivi fedelmente il parlato in dialetto, senza tradurre in italiano standard. Mantieni parole dialettali e ripetizioni.",
+  "generatedAt": "2026-01-25T16:57:16.196Z",
+  "sourceAudio": "audio-1769360218909-984538935.mp3",
+  "segments": [
+    {
+      "start": 0,
+      "end": 5,
+      "text": "Salute, grazie a tutti i cucineri, benvenuti sul spettacolo!"
+    },
+    {
+      "start": 5,
+      "end": 9,
+      "text": "Oggi ho preparato un brato famoso di questa sardinia meravigliosa."
+    },
+    {
+      "start": 9,
+      "end": 11,
+      "text": "Fregola con cucciola."
+    },
+    {
+      "start": 11,
+      "end": 13,
+      "text": "Dessere dove è questa sardinia."
+    },
+    {
+      "start": 13,
+      "end": 15,
+      "text": "Questa è la mappa."
+    },
+    {
+      "start": 15,
+      "end": 19,
+      "text": "La fregola è una vasta sarda fatta da un rin di bocicietta sulla simbola."
+    },
+    {
+      "start": 19,
+      "end": 21,
+      "text": "Il gusto di questi ingredienti che si servono."
+    },
+    {
+      "start": 21,
+      "end": 24,
+      "text": "Lavare la cucciola di più fresca."
+    },
+    {
+      "start": 24,
+      "end": 27,
+      "text": "Poi mettere il bagno in cucciola per una varie ore in acqua salita."
+    },
+    {
+      "start": 27,
+      "end": 30,
+      "text": "Poi mettere la cucciola in cucciola in cucciola."
+    },
+    {
+      "start": 30,
+      "end": 33,
+      "text": "Poi mettere la cucciola in acqua salita."
+    },
+    {
+      "start": 33,
+      "end": 36,
+      "text": "Poi mettere la cucciola in acqua salita."
+    },
+    {
+      "start": 36,
+      "end": 38,
+      "text": "Poi mettere la cucciola in acqua salita."
+    },
+    {
+      "start": 38,
+      "end": 40,
+      "text": "Preparare la cucciola in acqua."
+    },
+    {
+      "start": 40,
+      "end": 43,
+      "text": "Poi mettere la cucciola in acqua."
+    },
+    {
+      "start": 43,
+      "end": 46,
+      "text": "La cucciola in cucciola in acqua."
+    },
+    {
+      "start": 46,
+      "end": 49,
+      "text": "Quando la cucciola in cucciola in cucciola in acqua salita."
+    },
+    {
+      "start": 49,
+      "end": 52,
+      "text": "Poi mettere la cucciola in acqua salita."
+    },
+    {
+      "start": 52,
+      "end": 54,
+      "text": "Poi mettere la cucciola in acqua salita."
+    },
+    {
+      "start": 54,
+      "end": 58,
+      "text": "Aggiungere la cucciola e regola al brodo."
+    },
+    {
+      "start": 58,
+      "end": 60,
+      "text": "Se regola si guarda in 5 minuti."
+    },
+    {
+      "start": 60,
+      "end": 62,
+      "text": "Poi mettere la cucciola in acqua salita."
+    },
+    {
+      "start": 62,
+      "end": 64,
+      "text": "E' pronto a preparare e sabore."
+    },
+    {
+      "start": 64,
+      "end": 66,
+      "text": "Buon appetito!"
+    }
+  ]
+}

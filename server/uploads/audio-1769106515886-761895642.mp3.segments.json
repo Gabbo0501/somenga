@@ -1,0 +1,129 @@
+{
+  "model": "ggml-large-v3-turbo.bin",
+  "language": "it",
+  "prompt": "Trascrivi fedelmente il parlato in dialetto, senza tradurre in italiano standard. Mantieni parole dialettali e ripetizioni.",
+  "generatedAt": "2026-01-22T18:28:51.216Z",
+  "sourceAudio": "audio-1769106515886-761895642.mp3",
+  "segments": [
+    {
+      "start": 0,
+      "end": 4.79,
+      "text": "Ciao amici, chi è un bel paro di cavolfiù? Ma cos'è che fai con i cavolfiù se"
+    },
+    {
+      "start": 4.79,
+      "end": 6,
+      "text": "non le solite roba?"
+    },
+    {
+      "start": 6,
+      "end": 11,
+      "text": "E se fassessi un bel risotto? Strano? Forse, ma vedete che buono il vino."
+    },
+    {
+      "start": 11,
+      "end": 15,
+      "text": "Cominciamo a preparare un po' di ciuffè di cavolfiù a camera e a chi?"
+    },
+    {
+      "start": 15,
+      "end": 18,
+      "text": "Metto sull'acqua a bivì che deve una scutata di 10 minuti di cavolfiù."
+    },
+    {
+      "start": 18,
+      "end": 23,
+      "text": "Tiri fuori dall'acqua, sale e pevere che dona passata con la tua roba elettrica"
+    },
+    {
+      "start": 23,
+      "end": 26,
+      "text": "Metto un di parte e cominciamo al risotto."
+    },
+    {
+      "start": 26,
+      "end": 30.17,
+      "text": "Ma la solita maniera, buttare e scicola. Appena la passissi dentro il riso, ch"
+    },
+    {
+      "start": 30.17,
+      "end": 33,
+      "text": "iediamo una tostata e via con il ciuffè."
+    },
+    {
+      "start": 33,
+      "end": 36.42,
+      "text": "Nel momento di cominciare con il brodo. E dopo un cinque minuti dentro la crema"
+    },
+    {
+      "start": 36.42,
+      "end": 37,
+      "text": "del cavolfiù."
+    },
+    {
+      "start": 37,
+      "end": 41,
+      "text": "Un bel cassino del brodo e avanti a chi? Mancherà una mano 10 minuti."
+    },
+    {
+      "start": 41,
+      "end": 44.59,
+      "text": "Preparo i frigoi di speck, metto su una padella che stacca mingajò e faccio sec"
+    },
+    {
+      "start": 44.59,
+      "end": 45,
+      "text": "care."
+    },
+    {
+      "start": 45,
+      "end": 48,
+      "text": "E appena si sfregi, taglio una fettina fin fin."
+    },
+    {
+      "start": 48,
+      "end": 51,
+      "text": "E finiscono con il stracchino verde e un po' di aromatica."
+    },
+    {
+      "start": 51,
+      "end": 54.81,
+      "text": "Appena si deslingua, la mantecata finale con un po' di buttare e un po' di gr"
+    },
+    {
+      "start": 54.81,
+      "end": 55,
+      "text": "ana."
+    },
+    {
+      "start": 55,
+      "end": 56,
+      "text": "e un po' di grana."
+    },
+    {
+      "start": 56,
+      "end": 58,
+      "text": "L'è ora da impiatare ed è finiscono con il speck."
+    },
+    {
+      "start": 58,
+      "end": 59,
+      "text": "E un rame d'usmarino."
+    },
+    {
+      "start": 59,
+      "end": 61,
+      "text": "Sicché il profumo è il gay."
+    },
+    {
+      "start": 61,
+      "end": 62,
+      "text": "Cremus le cremus."
+    },
+    {
+      "start": 62,
+      "end": 65,
+      "text": "Ma sa che anche anche ci ci saranno domani."
+    }
+  ]
+}

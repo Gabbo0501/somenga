@@ -1,0 +1,15 @@
+/* Footer fixed height to match layout calculation */
+.site-footer {
+  height: var(--footer-height) !important;
+  min-height: var(--footer-height) !important;
+  background-color: rgb(31, 27, 27);
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 0 1rem;
+}
+
+.site-footer .container-fluid {
+  display: flex;
+  align-items: center;
+}

@@ -1,0 +1,99 @@
+{
+  "model": "ggml-large-v3-turbo.bin",
+  "language": "it",
+  "prompt": "Trascrivi fedelmente il parlato in dialetto, senza tradurre in italiano standard. Mantieni parole dialettali e ripetizioni.",
+  "generatedAt": "2026-01-22T19:41:54.925Z",
+  "sourceAudio": "audio-1769110897589-543149502.mp3",
+  "segments": [
+    {
+      "start": 0,
+      "end": 5.44,
+      "text": "Rus come il sang, fort come il barbera, voi ricordate adesso, ma gran Turin. An"
+    },
+    {
+      "start": 5.44,
+      "end": 9.54,
+      "text": "cugiani zagrini, unica sola la tua blossaiera."
+    },
+    {
+      "start": 9.54,
+      "end": 15.51,
+      "text": "Imnisio dal niente, da guerra e fam, carri bestiame, tessere, galera, fratei"
+    },
+    {
+      "start": 15.51,
+      "end": 20.66,
+      "text": "morti in Russia e partigiani, famiglie spantià, sparduva ogni bandiera."
+    },
+    {
+      "start": 20.92,
+      "end": 26.52,
+      "text": "Ero pover, livid, a sbarriva, nianca soltas la pelle e parrische e duvia visur"
+    },
+    {
+      "start": 26.52,
+      "end": 31.04,
+      "text": "ier, briguer, preguer fina l'ultima gussa d'Altofià."
+    },
+    {
+      "start": 31.04,
+      "end": 37.89,
+      "text": "Fumè avuria di nacicanquat, par divertisse e duvio riet poc, par mangè e mangia"
+    },
+    {
+      "start": 37.89,
+      "end": 39.44,
+      "text": "vo fina i gatt."
+    },
+    {
+      "start": 39.44,
+      "end": 46.19,
+      "text": "Ero nion, i fur come i fabioc, manafiori la vio e i tiere ti, Turin, tagliant"
+    },
+    {
+      "start": 46.19,
+      "end": 49.78,
+      "text": "la sel, all'era tua bravura, gioventù nostra,"
+    },
+    {
+      "start": 50.28,
+      "end": 53.48,
+      "text": "che tutti i sagrini e portavi via con tua faccia dura."
+    },
+    {
+      "start": 53.48,
+      "end": 60.34,
+      "text": "Tua faccia dovrie, me Valentin, me Castian, Riga, Loic e colpistina ad Gabet,"
+    },
+    {
+      "start": 60.34,
+      "end": 64.56,
+      "text": "che i fazia venire tutti i folli, con vinti dribbling e poi all'era gol."
+    },
+    {
+      "start": 64.56,
+      "end": 69.34,
+      "text": "Filadelfia, ma chi sarà il vilano a Ciamenum Camp?"
+    },
+    {
+      "start": 69.34,
+      "end": 75.4,
+      "text": "L'era una cunha da speranze, vita, drinascenza, all'era sognè, criè, l'era la"
+    },
+    {
+      "start": 75.4,
+      "end": 78.8,
+      "text": "lunga, l'era la strada della nostra cardenza."
+    },
+    {
+      "start": 79.64,
+      "end": 85.69,
+      "text": "Il tlas vinci il mondo, a vint'anni, il tses mort, me turing grand, me turing"
+    },
+    {
+      "start": 85.69,
+      "end": 86.14,
+      "text": "fort."
+    }
+  ]
+}

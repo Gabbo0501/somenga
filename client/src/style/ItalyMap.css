@@ -1,0 +1,140 @@
+/* Container for the map page - allows content to grow beyond viewport */
+.map-page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - var(--nav-height) - var(--footer-height));
+}
+
+.map-layout {
+  display: flex;
+  flex-direction: row;
+  gap: 0rem;
+  padding: 0rem;
+  height: 100%;
+  align-items: stretch;
+  margin: 0 auto;
+  justify-content: center;
+  overflow: visible; /* allow overlap */
+}
+
+.map-section {
+  flex: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1; /* lower than sidebar so sidebar appears in front */
+  overflow: visible;
+}
+
+.italy-map-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.italy-map {
+  height: auto;
+  width: 200%;
+  max-width: 2000px;
+  display: block;
+  margin: 0 auto;
+  background: transparent;
+}
+
+/* Ensure inline SVG has transparent background */
+.italy-map svg {
+  background: transparent;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.info-sidebar {
+  flex: 0 0 360px;
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 1rem;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 4; /* place sidebar above the map */
+  margin-left: -100px; /* overlap amount; tweak if needed */
+}
+
+.sidebar-title {
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 0.5rem 0;
+}
+
+.region-confirm-title {
+  color: var(--color-dark);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.region-confirm-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Match modal/home button lift + shadow for map confirm buttons */
+.region-confirm-actions .btn {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border-radius: 8px;
+}
+
+.region-confirm-actions .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.16);
+}
+
+.region-confirm-actions .btn:active {
+  transform: translateY(0);
+}
+
+.region-confirm-actions .btn.btn-dark {
+  background-color: var(--color-dark);
+  color: white;
+  border: 2px solid rgba(0,0,0,0.06);
+}
+
+.region-confirm-actions .btn.btn-outline-dark {
+  background-color: rgba(255, 255, 255, 0.95);
+  border: 2px solid var(--color-dark);
+  color: var(--color-dark);
+}
+
+/* Modal action buttons in sidebar */
+.region-info-actions {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  align-items: stretch;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-3);
+}
+
+.region-info-actions .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.region-info-actions .btn i {
+  font-size: 1.1rem;
+}

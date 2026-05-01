@@ -1,0 +1,942 @@
+/* Upload Page - Replica esatta del prototipo */
+
+.upload-container {
+  padding: 0.25rem 2rem 0.25rem 2rem;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.upload-title {
+  font-size: 1.8rem;
+  color: white;
+  text-align: center;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  padding-bottom: 1rem;
+}
+
+.upload-content {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+/* ==================== LEFT SECTION ==================== */
+.left-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.section-header {
+  font-size: 1rem;
+  color: var(--color-dark);
+  text-align: center;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+/* Specific style for the Upload page header (keeps original styles separated)
+   Use this class on the Upload page when stronger visibility is needed */
+.upload-section-header {
+  font-size: 1.3rem;
+  color: white;
+  text-align: center;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.5rem;
+  background-color: rgba(39, 25, 23, 0.6);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.title-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.title-label {
+  font-size: 0.85rem;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.title-input {
+  padding: 0.8rem 1rem;
+  border: 2px solid var(--color-1);
+  background-color: rgba(255, 255, 255, 0.92);
+  border-radius: 6px;
+  font-size: 1.2rem;
+  color: var(--color-dark);
+  font-family: "IM Fell English SC", Georgia, 'Times New Roman', serif;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.title-input:focus {
+  border-color: var(--color-1);
+  background-color: white;
+}
+
+.title-input.error {
+  border-color: #c62828;
+}
+
+.title-input::placeholder {
+  color: rgba(0, 0, 0, 0.45);
+  font-style: italic;
+}
+
+.upload-box {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 12px;
+  padding: 1.4rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 170px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.3s, border 0.3s;
+  border: 3px dashed var(--color-1);
+}
+
+/* Inline confirmation for quiz delete (compact, non-blocking) */
+.inline-confirm {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: 0.4rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.02);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+.inline-text {
+  font-size: 0.85rem;
+  color: var(--color-dark);
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0.03em;
+  font-family: "IM Fell English SC", Georgia, 'Times New Roman', serif;
+}
+.inline-actions {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+.inline-actions .inline-delete,
+.inline-actions .inline-cancel {
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  border: none;
+  font-weight: 700;
+}
+.inline-actions .inline-delete {
+  background: var(--color-dark);
+  color: white;
+}
+.inline-actions .inline-delete:hover {
+  filter: brightness(0.95);
+}
+.inline-actions .inline-cancel {
+  background: transparent;
+  color: var(--color-dark);
+  border: 1px solid rgba(0,0,0,0.08);
+}
+.inline-actions .inline-cancel:hover {
+  background: rgba(0,0,0,0.02);
+}
+
+.upload-box.error {
+  border-color: #c62828;
+}
+
+.upload-icon {
+  font-size: 3rem;
+  color: var(--color-dark);
+}
+
+.upload-text {
+  font-size: 0.9rem;
+  text-align: center;
+  color: var(--color-dark);
+  line-height: 1.4;
+  margin-bottom: 0.3rem;
+}
+
+.upload-format {
+  font-size: 0.75rem;
+  color: var(--color-1);
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.file-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.file-icon {
+  font-size: 3.5rem;
+  color: var(--color-dark);
+}
+
+.file-name {
+  font-size: 0.9rem;
+  color: var(--color-dark);
+  text-align: center;
+  word-break: break-word;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: transparent;
+  border: none;
+  font-size: 0.8rem;
+  color: var(--color-dark);
+  cursor: pointer;
+  padding: 0.3rem 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.delete-btn:hover {
+  text-decoration: underline;
+}
+
+.category-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.category-label {
+  font-size: 0.85rem;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.category-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.category-btn {
+  flex: 1;
+  padding: 0.7rem;
+  border: 1px solid var(--color-1);
+  background-color: rgba(255, 255, 255, 0.92);
+  color: var(--color-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.category-btn.error {
+  border-color: #c62828;
+  border-width: 2px;
+}
+
+.category-btn.active {
+  background-color: var(--color-dark);
+  color: white;
+}
+
+/* Hover similar to publish button (but skip when in error state) */
+.category-btn:not(.error):hover {
+  background-color: var(--color-dark);
+  border-color: var(--color-1);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.region-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.region-label {
+  font-size: 0.85rem;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.region-select-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.92);
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+  transition: all 0.3s;
+  border: 2px solid var(--color-1);
+}
+
+.region-select-wrapper.error {
+  border-color: #c62828;
+}
+
+.region-select {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  color: var(--color-dark);
+  text-transform: capitalize;
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+  font-family: "IM Fell English SC", Georgia, 'Times New Roman', serif;
+}
+
+.region-icon {
+  font-size: 1.2rem;
+  color: var(--color-dark);
+  margin-left: 0.5rem;
+  pointer-events: none;
+}
+
+.publish-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.6rem;
+}
+
+.publish-btn {
+  flex: 1.2;
+  min-width: 220px;
+  padding: 1rem 1.5rem;
+  background-color: var(--color-dark);
+  color: white;
+  border: none;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 700;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.publish-allow-error {
+  margin-top: 0.25rem;
+  align-self: flex-start;
+}
+
+.community-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.publish-progress {
+  margin-top: 0.65rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  background: rgba(39, 25, 23, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.publishing-modal {
+  padding: 3rem 3.2rem 2.6rem;
+}
+
+.publishing-icon {
+  font-size: 4rem;
+  color: var(--color-dark);
+  margin-bottom: 1.2rem;
+}
+
+.publishing-modal .publish-progress {
+  margin-top: 1rem;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+.publishing-modal .publish-progress-track {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.publishing-modal .publish-progress-fill {
+  background: var(--color-dark);
+}
+
+.publishing-modal .publish-cancel-btn {
+  margin-top: 1.3rem;
+  width: auto;
+  min-width: 220px;
+  display: inline-flex;
+  justify-content: center;
+}
+
+.publish-progress-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.publish-progress-label {
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.75rem;
+}
+
+.publish-progress-time {
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 800;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.publish-progress-track {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  overflow: hidden;
+}
+
+.publish-progress-fill {
+  height: 100%;
+  background: rgba(255, 255, 255, 0.82);
+  border-radius: 999px;
+  width: 0%;
+  transition: width 0.2s linear;
+}
+
+.publish-cancel-btn {
+  margin-top: 0.65rem;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.92);
+  border: 2px solid var(--color-1);
+  color: var(--color-dark);
+  border-radius: 8px;
+  padding: 0.65rem 0.9rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.publish-cancel-btn:hover {
+  transform: translateY(-1px);
+  background: #fff;
+}
+
+.publish-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.publish-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.community-checkbox {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.community-checkbox.error {
+  border: 1.5px solid #c62828;
+  padding: 0.2rem 0.4rem;
+  border-radius: 6px;
+  background-color: rgba(198, 40, 40, 0.04);
+}
+
+.info-icon {
+  color: var(--color-dark);
+  background-color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-dark);
+  cursor: help;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.community-label {
+  font-size: 0.85rem;
+  color: var(--color-dark);
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  font-family: "IM Fell English SC", Georgia, 'Times New Roman', serif;
+  white-space: nowrap;
+}
+
+.checkbox-input {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  background-color: #d4d4d4;
+  border: 1.5px solid var(--color-dark);
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.checkbox-input:focus {
+  outline: 3px solid rgba(0,0,0,0.08);
+}
+
+.checkbox-input::after {
+  content: '';
+  font-size: 16px;
+  color: var(--color-dark);
+  display: none;
+}
+
+.checkbox-input:checked::after {
+  content: '\2713';
+  display: block;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.85);
+  color: white;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease-in-out, transform 0.15s;
+}
+
+.info-icon:hover .tooltip {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-4px);
+}
+/* ==================== VALIDATION ERRORS ==================== */
+.error-message {
+  color: #c62828;
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  animation: fadeIn 0.3s ease-in;
+}
+
+/* Reserve space for validation messages to avoid layout shifts */
+.error-slot {
+  min-height: 1.5rem;
+  display: flex;
+  align-items: flex-start;
+}
+
+.error-slot .error-message {
+  visibility: hidden;
+}
+
+.error-slot .error-message.is-visible {
+  visibility: visible;
+}
+
+/* Left-column specific errors: make them more visible on background */
+.left-section .error-message {
+  color: rgba(255, 255, 255, 0.95);
+  background-color: rgba(39, 25, 23, 0.45);
+  padding: 0.25rem 0.45rem;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  display: inline-block;
+  margin-top: 0.35rem;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+/* Make specific left-column validation messages sit closer to their input fields */
+.title-section .error-message,
+.upload-box + .error-slot .error-message,
+.category-section .error-message,
+.region-section .error-message {
+  margin-top: 0rem;
+}
+
+.error-message.submit-error {
+  font-size: 0.75rem;
+  text-align: center;
+  padding: 0.5rem;
+  background-color: rgba(198, 40, 40, 0.1);
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* ==================== RIGHT SECTION ==================== */
+.right-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.quiz-container {
+  background-color: rgba(255, 255, 255, 0.75);
+  border-radius: 12px;
+  padding: 1.2rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  position: relative;
+  height: auto;
+  border: 2px solid var(--color-1);
+}
+
+.question-box {
+  background-color: rgba(149, 120, 79, 0.25);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  min-height: 45px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  transition: all 0.3s;
+  border: 2px solid rgba(149, 120, 79, 0.4);
+  margin-top: 0.8rem;
+}
+
+.question-box.error {
+  border-color: #c62828;
+}
+
+.question-input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-size: 1.2rem;
+  color: var(--color-dark);
+  text-align: left;
+  outline: none;
+  font-family: "IM Fell English SC", Georgia, 'Times New Roman', serif;
+  line-height: 1.4;
+  resize: none;
+  padding: 0.25rem 0.25rem;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+  /* allow breaking of extremely long uninterrupted strings */
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  overflow: hidden;
+}
+
+.question-input::placeholder {
+  color: rgba(103,63,63,0.55);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.9rem;
+}
+
+/* Hint box and input (smaller, single line) */
+.hint-box {
+  background-color: rgba(149, 120, 79, 0.25);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  min-height: 45px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  transition: all 0.3s;
+  border: 2px solid rgba(149, 120, 79, 0.4);
+  margin-top: 0.8rem;
+}
+
+.hint-box.error {
+  border-color: #c62828;
+}
+
+.hint-input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-size: 1.1rem;
+  color: var(--color-dark);
+  text-align: left;
+  outline: none;
+  font-family: "IM Fell English SC", Georgia, 'Times New Roman', serif;
+  line-height: 1.4;
+  padding: 0.25rem 0.25rem;
+  resize: none;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+  /* allow breaking of extremely long uninterrupted strings */
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  overflow: hidden;
+}
+
+.hint-input::placeholder {
+  color: rgba(103,63,63,0.55);
+  font-size: 0.95rem;
+}
+
+.answers-section {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  flex: 0 0 auto;
+}
+
+.answer-row {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  column-gap: 1rem;
+  align-items: stretch;
+}
+
+.answer-label {
+  font-size: 1rem;
+  color: var(--color-dark);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.answer-input {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: rgba(149, 120, 79, 0.25);
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+  font-size: 1.1rem;
+  color: var(--color-dark);
+  outline: none;
+  font-family: "IM Fell English SC", Georgia, 'Times New Roman', serif;
+  transition: all 0.3s;
+  border: 2px solid rgba(149, 120, 79, 0.4);
+  resize: none;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+  /* allow breaking of extremely long uninterrupted strings */
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  min-height: 45px;
+  overflow: hidden;
+}
+
+.answer-input.error {
+  border-color: #c62828;
+}
+
+.answer-input::placeholder {
+  color: rgba(103,63,63,0.55);
+  font-size: 0.95rem;
+}
+
+.correct-answer-section {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-bottom: 0;
+}
+
+.correct-label {
+  font-size: 0.8rem;
+  color: var(--color-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.correct-options {
+  display: flex;
+  gap: 0.7rem;
+}
+
+.correct-top {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.correct-error {
+  left: 1.2rem;
+  bottom: 1.6rem;
+  margin-top: 0;
+  transform: none;
+  text-align: left;
+  z-index: 5;
+}
+
+.correct-btn {
+  /* custom square checkbox */
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  background-color: var(--color-3);
+  border: 2px solid var(--color-2);
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: var(--color-dark);
+  font-size: 0.9rem;
+  color: var(--color-dark);
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  line-height: 1.05;
+  font-family: "IM Fell English SC", Georgia, 'Times New Roman', serif;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-dark);
+}
+
+.publish-section .community-checkbox,
+.community-checkbox {
+  background-color: rgba(39, 25, 23, 0.6);
+  padding: 0.28rem 0.6rem;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.community-checkbox .community-label {
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+.correct-btn.active {
+  background-color: var(--color-dark);
+  border-color: var(--color-2);
+  color: white;
+}
+
+/* Error state for correct-answer buttons */
+.correct-btn.error {
+  border-color: #c62828;
+}
+
+/* Hover style for correct-answer buttons to match publish button */
+.correct-btn {
+  transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.correct-btn:not(.error):hover {
+  background-color: var(--color-dark);
+  color: white;
+  border-color: var(--color-2);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.quiz-actions {
+  margin-top: 0.9rem;
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.upload-quiz-nav-btn,
+.quiz-delete-btn,
+.quiz-add-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-dark);
+  cursor: pointer;
+  padding: 0.3rem;
+  transition: all 0.2s;
+}
+
+.upload-quiz-nav-btn {
+  font-size: 1.2rem;
+}
+
+.quiz-delete-btn {
+  font-size: 1.4rem;
+}
+
+.quiz-add-btn {
+  font-size: 1.8rem;
+}
+
+.upload-quiz-nav-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}

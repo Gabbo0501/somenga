@@ -1,0 +1,131 @@
+.main-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.12em;
+  margin: 0;
+  line-height: 1;
+}
+
+.navbar {
+  padding-top: 0;
+  padding-bottom: 0;
+  height: var(--nav-height) !important;
+  min-height: var(--nav-height) !important;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .main-title {
+    font-size: 1.6rem;
+  }
+}
+
+.navbar .container-fluid {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-brand {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.navbar .navbar-brand .main-title {
+  margin: 0;
+}
+
+/* Palette usage: darkest color for navbar background */
+.navbar {
+  background-color: var(--color-dark) !important;
+}
+.navbar .navbar-brand .main-title {
+  color: var(--color-light) !important;
+}
+.navbar .nav-link {
+  color: var(--color-light) !important;
+}
+
+/* Home icon in navbar (frameless) */
+.nav-home-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-light);
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  padding: 0.35rem 0.6rem;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+.nav-home-icon i {
+  font-size: 2.2rem;
+  color: var(--color-light);
+}
+.nav-home-icon:hover {
+  color: var(--color-3);
+  text-decoration: none;
+}
+
+/* Back icon should match the home icon style and size */
+.nav-back-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-light);
+  background: transparent;
+  border: none;
+  padding: 0.35rem 0.6rem;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.nav-back-icon i {
+  font-size: 2.2rem;
+  color: var(--color-light);
+}
+.nav-back-icon:hover {
+  color: var(--color-3);
+}
+
+/* Simple back character styling (left angle) */
+
+/* Right icons container */
+.nav-right-icons {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Profile icon in navbar */
+.nav-profile-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-light);
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  padding: 0.35rem 0.6rem;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.nav-profile-icon i {
+  font-size: 2.2rem; /* match .nav-home-icon i */
+  color: var(--color-light);
+}
+
+.nav-profile-icon,
+.nav-profile-icon i {
+  box-shadow: none !important;
+}
+

@@ -1,0 +1,94 @@
+{
+  "model": "ggml-large-v3-turbo.bin",
+  "language": "it",
+  "prompt": "Trascrivi fedelmente il parlato in dialetto, senza tradurre in italiano standard. Mantieni parole dialettali e ripetizioni.",
+  "generatedAt": "2026-01-22T12:25:27.430Z",
+  "sourceAudio": "audio-1769084683444-407083103.mp3",
+  "segments": [
+    {
+      "start": 0,
+      "end": 8.18,
+      "text": "Ciuri, ciuri, ciuri di tutto l'anno, l'amore che mi rasti ti ritorno."
+    },
+    {
+      "start": 8.18,
+      "end": 15.92,
+      "text": "Ciuri, ciuri, ciuri di tutto l'anno, l'amore che mi rasti ti ritorno."
+    },
+    {
+      "start": 16.52,
+      "end": 24.58,
+      "text": "La, la, la, la, la, la, la, la, la, la, la, la, la. Lo sabato se sapi alle grad"
+    },
+    {
+      "start": 24.58,
+      "end": 31.52,
+      "text": "ori, piato qua bebbetta la muccheri."
+    },
+    {
+      "start": 31.52,
+      "end": 42.18,
+      "text": "Con la bebbetta ci porta i dinari, con la bebbetta ci mori i lucori."
+    },
+    {
+      "start": 42.18,
+      "end": 50.14,
+      "text": "Ciuri, ciuri, ciuri di tutto l'anno, l'amore che mi rasti, ti lo torno."
+    },
+    {
+      "start": 50.14,
+      "end": 58.28,
+      "text": "Ciuri, ciuri, ciuri di tutto l'anno, l'amore che mi rasti, ti lo torno."
+    },
+    {
+      "start": 58.44,
+      "end": 65.58,
+      "text": "La la la la la la la la la la la la la la la la la la la. Si troppo dispettosa"
+    },
+    {
+      "start": 65.58,
+      "end": 72.7,
+      "text": "tu con mia, casco rovetto su minzorno al pia."
+    },
+    {
+      "start": 73.7,
+      "end": 84.18,
+      "text": "Si bruttando la faccia e intalutoni, amara godi picchia di mogchieri."
+    },
+    {
+      "start": 84.18,
+      "end": 92.26,
+      "text": "Sciuri sciuri sciuritti tutto l'anno, l'amore camera spettino tonno."
+    },
+    {
+      "start": 92.26,
+      "end": 100.48,
+      "text": "Sciuri sciuri sciuritti tutto l'anno, l'amore camera spettino tonno."
+    },
+    {
+      "start": 100.62,
+      "end": 104.5,
+      "text": "La la la la la la la la la la la la la la la la."
+    },
+    {
+      "start": 104.5,
+      "end": 114.88,
+      "text": "Sciuri del rossi rossi allo sbucciare, amara l'uomo ca fimmini criri."
+    },
+    {
+      "start": 114.88,
+      "end": 126.82,
+      "text": "Amara tu spasso praniare, l'usso di paradiso nonni veri."
+    },
+    {
+      "start": 127.54,
+      "end": 134.64,
+      "text": "Sciuri, sciuri, sciuritti tutto l'anno, l'amore camera spettino torno."
+    },
+    {
+      "start": 134.64,
+      "end": 142.44,
+      "text": "Sciuri, sciuri, sciuritti tutto l'anno, l'amore camera spettino torno."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+/* About Dialect Modal Styles */
+
+.dialect-modal {
+  background-color: white;
+  border-radius: 16px;
+  padding: 0;
+  max-width: 800px;
+  width: 92%;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.3s ease-out;
+  overflow: hidden;
+  border: 2px solid var(--color-4);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dialect-modal .modal-header {
+  padding: 1.6rem 1.8rem;
+  background-color: var(--color-4);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.dialect-modal .modal-header h2 {
+  font-size: 1.6rem;
+  color: white;
+  margin: 0;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dialect-modal .modal-body {
+  padding: 1rem 1.25rem;
+  overflow-y: auto;
+  flex: 1;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.dialect-info h3 {
+  font-size: 2.2rem;
+  color: var(--color-dark);
+  margin-bottom: 2rem;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dialect-description {
+  font-size: 1.1rem;
+  color: var(--color-dark);
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.dialect-description p {
+  margin-bottom: 1.2rem;
+}
+
+.dialect-modal .modal-footer {
+  padding: 0.75rem 1rem;
+  background-color: white;
+  border-top: 1px solid var(--color-3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.dialect-modal .modal-footer .modal-btn {
+  padding: 0.55rem 1.2rem;
+  font-size: 0.95rem;
+  border-radius: 10px;
+}

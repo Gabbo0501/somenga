@@ -1,0 +1,272 @@
+/* Dictionary Modal Styles */
+
+.dictionary-modal {
+  background-color: white;
+  border-radius: 16px;
+  padding: 0;
+  max-width: 860px;
+  width: 92%;
+  height: clamp(520px, 72vh, 720px);
+  max-height: 72vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.3s ease-out;
+  overflow: hidden;
+  border: 2px solid var(--color-4);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dictionary-modal .modal-header {
+  padding: 1.6rem 1.8rem;
+  background-color: var(--color-4);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.dictionary-modal .modal-header h2 {
+  font-size: 1.6rem;
+  color: white;
+  margin: 0;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dictionary-modal .modal-body {
+  padding: 1rem 1.25rem;
+  overflow: hidden;
+  flex: 1;
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* ==================== DICTIONARY CONTROLS ==================== */
+.dictionary-controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+
+/* Use same search-bar style as RegionStories for visual consistency */
+.dictionary-controls .search-box {
+  flex: 1;
+  min-width: 250px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.dictionary-controls .search-box i {
+  position: absolute;
+  left: 1rem;
+  color: var(--color-1);
+  pointer-events: none;
+}
+
+.dictionary-controls .search-box input {
+  width: 100%;
+  padding: 0.6rem 1rem 0.6rem 2.5rem;
+  border: 2px solid var(--color-3);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+  background-color: white;
+  color: var(--color-dark);
+}
+
+.dictionary-controls .search-box input:focus {
+  outline: none;
+  border-color: var(--color-1);
+  background-color: white;
+}
+
+.dictionary-controls .search-box input::placeholder {
+  color: rgba(0,0,0,0.45);
+  font-style: italic;
+}
+
+.sort-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.sort-controls label {
+  font-size: 1rem;
+  color: var(--color-dark);
+  font-weight: 600;
+}
+
+.sort-controls select {
+  padding: 0.9rem 1.2rem;
+  border: 2px solid var(--color-1);
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: white;
+  color: var(--color-dark);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 200px;
+}
+
+.sort-controls select:focus {
+  outline: none;
+  border-color: var(--color-1);
+  background-color: rgba(203, 200, 180, 0.1);
+}
+
+/* ==================== DICTIONARY LIST ==================== */
+.dictionary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.results-count {
+  text-align: center;
+  padding: 0.4rem 0;
+  font-size: 0.98rem;
+  color: var(--color-1);
+  font-weight: 600;
+  margin: 0;
+}
+
+/* ==================== WORDS TABLE ==================== */
+.words-table {
+  border: 2px solid var(--color-1);
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: white;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: var(--color-2);
+  color: #ffffff;
+  font-family: "IM Fell English SC", serif;
+  padding: 1.2rem 1.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.table-body {
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+/* Custom scrollbar */
+.table-body::-webkit-scrollbar {
+  width: 10px;
+}
+
+.table-body::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  margin: 4px 0;
+}
+
+.table-body::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-1) 0%, #a89968 100%);
+  border-radius: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  transition: background 0.2s ease;
+}
+
+.table-body::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #c8b568 0%, var(--color-1) 100%);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.table-body::-webkit-scrollbar-thumb:active {
+  background: var(--color-dark);
+}
+
+/* Firefox scrollbar */
+.table-body {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-1) rgba(0, 0, 0, 0.05);
+}
+
+.table-header .col-word,
+.table-header .col-translation {
+  color: #ffffff;
+}
+
+.word-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 1.2rem 1.8rem;
+  border-bottom: 1px solid var(--color-2);
+  transition: background-color 0.2s ease;
+  background-color: white;
+}
+
+.word-row:last-child {
+  border-bottom: none;
+}
+
+.word-row:hover {
+  background-color: rgba(186, 170, 127, 0.15);
+}
+
+.col-word {
+  font-weight: 700;
+  color: var(--color-dark);
+  font-size: 1.05rem;
+}
+
+.col-translation {
+  color: var(--color-dark);
+  font-size: 1rem;
+}
+
+/* ==================== MODAL FOOTER ==================== */
+.dictionary-modal .modal-footer {
+  padding: 0.75rem 1rem;
+  background-color: white;
+  border-top: 1px solid var(--color-3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.dictionary-modal .modal-footer .modal-btn {
+  padding: 0.55rem 1.2rem;
+  font-size: 0.95rem;
+  border-radius: 10px;
+}

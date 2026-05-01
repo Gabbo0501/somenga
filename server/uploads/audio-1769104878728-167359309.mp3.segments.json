@@ -1,0 +1,104 @@
+{
+  "model": "ggml-large-v3-turbo.bin",
+  "language": "it",
+  "prompt": "Trascrivi fedelmente il parlato in dialetto, senza tradurre in italiano standard. Mantieni parole dialettali e ripetizioni.",
+  "generatedAt": "2026-01-22T18:01:33.589Z",
+  "sourceAudio": "audio-1769104878728-167359309.mp3",
+  "segments": [
+    {
+      "start": 0,
+      "end": 6.11,
+      "text": "Pesante sono le anni passate le mie spalle, ma io lo sa che era l'ora e rimano"
+    },
+    {
+      "start": 6.11,
+      "end": 7.32,
+      "text": "che ne ricardo."
+    },
+    {
+      "start": 7.32,
+      "end": 13.62,
+      "text": "Travaglio tutta l'ora senza allentare niente e giuro pane d'oro pure colnaio d"
+    },
+    {
+      "start": 13.62,
+      "end": 14.4,
+      "text": "ente."
+    },
+    {
+      "start": 14.4,
+      "end": 20.84,
+      "text": "Pesante sono le anni passate le mie spalle, passare troppo un freddo, con un"
+    },
+    {
+      "start": 20.84,
+      "end": 22.56,
+      "text": "lampo di scopetta,"
+    },
+    {
+      "start": 22.56,
+      "end": 28.97,
+      "text": "ma che era piccirito, contento e spencerato, e mi trovai presto, felice e marit"
+    },
+    {
+      "start": 28.97,
+      "end": 29.68,
+      "text": "ato."
+    },
+    {
+      "start": 29.68,
+      "end": 37.06,
+      "text": "Sposai una bella donna, e fu sempre sante via, perché sto riconcorratando, mog"
+    },
+    {
+      "start": 37.06,
+      "end": 37.94,
+      "text": "liere mia."
+    },
+    {
+      "start": 37.94,
+      "end": 45.47,
+      "text": "Abbiamo i bambini figli, cresciuti con l'amore, lui sono un operai, fa uno for"
+    },
+    {
+      "start": 45.47,
+      "end": 46.5,
+      "text": "atore."
+    },
+    {
+      "start": 46.5,
+      "end": 53.02,
+      "text": "Le sante sono le anni passate alle mie spalle, e tutto questo peso, io porto un"
+    },
+    {
+      "start": 53.02,
+      "end": 54.24,
+      "text": "capo in barca."
+    },
+    {
+      "start": 54.24,
+      "end": 60.14,
+      "text": "E siccome sono stanco di tutte queste cose, io rigo a mia stessa: \"Perché non"
+    },
+    {
+      "start": 60.14,
+      "end": 61.12,
+      "text": "ti riposo?\""
+    },
+    {
+      "start": 61.12,
+      "end": 67.21,
+      "text": "\"Ma pigliate la canna, e ti ne va a pescare, e tutte le pensieri li hanno in"
+    },
+    {
+      "start": 67.21,
+      "end": 70.56,
+      "text": "forno mare, e ancora sono vivo."
+    },
+    {
+      "start": 70.56,
+      "end": 76.82,
+      "text": "Non si sape quanto, è un po' di riposare sul luogo del Camposanto."
+    }
+  ]
+}
